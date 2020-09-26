@@ -67,3 +67,71 @@
 .pageWrapper .menu-box .heading-title{
 margin-top: 50px;
 }
+
+@media only screen and (max-width: 767px) {
+    .inner-menu-box{position: relative;}
+    .inner-menu-box .left, 
+    .inner-menu-box .right {
+        position: absolute;
+        top: -38px;        
+        font-size: 20px;
+        font-weight: bold;
+        display: inline-block;
+        cursor: pointer;
+        background: #d65106;
+        color: #fff;
+        width: 34px;
+        height: 34px;
+        padding-left: 8px;
+        overflow: hidden;
+        z-index: 9;
+    }
+    .inner-menu-box .left{
+        left: -15px;
+    }
+    .inner-menu-box .right{
+        left: -15px;
+    }
+    .inner-menu-box .left:after {
+        content: '\2329\2329\00A0\00A0\00A0\00A0\00A0\00A0\00A0\00A0\00A0\00A0\00A0\2329\2329';
+        
+    }
+    .inner-menu-box .right:after {
+       content: '\232A\232A\00A0\00A0\00A0\00A0\00A0\00A0\00A0\00A0\00A0\00A0\00A0\232A\232A'; 
+    }
+    
+    .inner-menu-box.menuhide .selectSection,
+    .inner-menu-box.menuhide #menuTabs .nav.nav-tabs {
+        display: none;
+    }
+    .inner-menu-box.menushow .selectSection,
+    .inner-menu-box.menushow #menuTabs .nav.nav-tabs{
+        background: #fff;
+        border: 1px solid #dcdcdc;
+        flex: 0 0 100%;
+    max-width: 100%;
+        position: absolute;        
+        z-index: 9;              
+        display: block;
+    }
+    .inner-menu-box.menushow .selectSection{
+        left:-16px;  
+        top:-4px;
+      width: 200px;
+      padding:10px 15px !important; 
+      z-index: 10;   
+      border-bottom: 0;
+    }
+
+    .inner-menu-box.menushow #menuTabs .nav.nav-tabs{
+      left:-16px;  
+      width: 200px;
+      padding:10px 15px; 
+      top:50px;
+    }
+    .inner-menu-box #menuTabs .tab-content{
+        flex: 0 0 100%;
+    max-width: 100%;
+    padding-left: 0;
+    }
+  }

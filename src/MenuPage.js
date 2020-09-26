@@ -5,6 +5,9 @@ import HeaderComponent from './components/Header';
 import FooterComponent from './components/Footer';
 import PageBanner from './components/PageBanner';
 class MenuPage extends Component {
+	state = {
+		isLaftPanActive: false,
+		}
     constructor(props) {
         super();
         this.state = {
@@ -15,7 +18,8 @@ class MenuPage extends Component {
         // Bind the handleSelect function already here (not in the render function)
         this.handleSelect = this.handleSelect.bind(this);
       }
-    render() {    
+    render() {  
+		const isOn = this.state.isLaftPanActive;  
       return (
 		  <div className="pageWrapper">
 		<HeaderComponent />
@@ -31,8 +35,10 @@ class MenuPage extends Component {
 				</div>
 			</div>
 			
-			<div className="inner-menu-box">
-      <div className="form-group col-3 pl-0"><select className="form-control"><option>Select</option><option>Food</option><option>Drinks</option></select></div>
+			<div className={isOn ? "inner-menu-box menushow" : "inner-menu-box menuhide"}>
+			<div className={isOn ? "left" : "right"} onClick={() => this.setState({isLaftPanActive: !isOn})}></div>
+      <div className="form-group selectSection col-3 pl-0">	 
+		  <select className="form-control"><option>Select</option><option>Food</option><option>Drinks</option></select></div>
      <Tabs id="menuTabs" activeKey={this.state.activeTab} onSelect={this.handleSelect}>
                 <Tab eventKey={1} title="All">
                 <div className="row">
