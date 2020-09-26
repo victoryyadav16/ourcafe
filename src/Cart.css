@@ -1,0 +1,81 @@
+.frmcontainer{float: right;}
+.frmcontainer .value-button {
+    display: inline-block;
+    border: 1px solid #ddd;
+    margin: 0px;
+    text-align: center;
+    vertical-align: middle;
+    padding: 5px 10px;
+    background: #eee;
+    -webkit-touch-callout: none;
+    -webkit-user-select: none;
+    -khtml-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+  }  
+  .frmcontainer .value-button:hover {
+    cursor: pointer;
+  }  
+  .frmcontainer .btndecrease {
+    margin-right: -4px;
+    border-radius: 8px 0 0 8px;
+  }  
+  .frmcontainer .btnincrease {
+    margin-left: -4px;
+    border-radius: 0 8px 8px 0;
+  }
+  .frmcontainer .txtinput {
+    text-align: center;
+    border: none;
+    border-top: 1px solid #ddd;
+    border-bottom: 1px solid #ddd;
+    margin: 0px;
+    width: 40px;
+    height: 38px;
+    position: relative;
+    top: 1px;
+  }  
+  .frmcontainer input[type=number]::-webkit-inner-spin-button,
+  .frmcontainer input[type=number]::-webkit-outer-spin-button {
+      -webkit-appearance: none;
+      margin: 0;
+  }
+
+.btn-card{
+    padding: 4px 10px;
+    border:0;
+    float: right;
+    font-size: .75rem;
+    font-weight: normal;
+}
+.addIcon{margin-right: -4px;}
+.frmcontainer .value-button{background: #545b62;color:#fff;border: 0;padding:0px 6px;}
+h5 .frmcontainer .value-button{padding:4px 6px;}
+.frmcontainer select{border: 1px solid #ced4da;border-radius: 2px;padding: 3px 4px; position: relative;top:1px;margin-right: 5px;}
+.frmcontainer .txtinput{height: 26px;font-size: 14px;}
+
+.bootcards-list .frmcontainer{float: none;}
+.bootcards-list .list-group-item .row > div.col-sm-6 {
+    margin-left: -10px;
+  }
+  
+  .bootcards-list .panel-title {
+    margin-top: 13px;
+    margin-right: 7px;
+  }
+  .bootcards-list .list-group-item-heading{padding-bottom:5px;}
+  .totalPrice{font-size: 14px;font-weight: bold;padding:5px 0;}
+  .btncontainer button + button{margin-left:15px;}
+
+  @media only screen and (max-width: 767px) {   
+    .bootcards-list .list-group-item-heading {
+      margin-top: 10px;
+    }
+
+  }
+
+  @media only screen and (max-width: 440px) {  
+    .btncontainer button{display: block;width: 100%;}
+    .btncontainer button + button{margin-left:0px;margin-top:10px;}
+  }

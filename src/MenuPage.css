@@ -1,0 +1,69 @@
+.heading-title {
+    margin-bottom: 50px;
+}
+.heading-title h2 {
+    color: #010101;
+    font-size: 28px;
+    font-weight: 500;
+}
+.heading-title p {
+    font-size: 18px;
+    font-weight: 200;
+    margin: 0px;
+}
+.inner-menu-box {
+    position: relative;
+}
+.inner-menu-box .nav-pills .nav-link {
+    font-size: 18px;
+    color: #1f1f1f;
+}
+.inner-menu-box .nav-pills .nav-link:hover,
+.inner-menu-box .nav-pills .nav-link.active {
+    background: #d65106;
+    color: #ffffff;
+}
+.inner-menu-box .card-body .card-title {
+    margin: 0 0 10px 0;
+    font-size: 16px;
+}
+.inner-menu-box .card-body .card-text {
+    line-height: normal;
+    color: #666;
+}
+.inner-menu-box .card-body h5{
+    font-size: 14px;
+    line-height: 26px;
+}
+.btn-card {
+    padding: 4px 10px;
+    border: 0;
+    float: right;
+    font-size: .75rem;
+    font-weight: normal;
+}
+.tab-content>.active{
+    opacity: 1;
+}
+.inner-menu-box #menuTabs{display: flex;}
+.inner-menu-box #menuTabs .nav-tabs{
+    flex: 0 0 25%;
+    max-width: 25%;
+    padding-right: 15px;
+    display: inline-block;
+}
+.inner-menu-box #menuTabs .nav-tabs li{display: flex;width: 100%;margin-bottom: 5px;}
+.inner-menu-box #menuTabs .nav-tabs li a{display: flex;width:100%;font-size: 18px;padding: .5rem 1rem; color: #1f1f1f;}
+.inner-menu-box #menuTabs .nav-tabs li.active a,
+.inner-menu-box #menuTabs .nav-tabs li:hover a{background: #d65106; color: #ffffff;border-radius: .25rem;text-decoration: none;}
+.inner-menu-box #menuTabs .tab-content{
+    flex: 0 0 75%;
+    max-width: 75%;
+    padding-left: 15px;
+}
+.pageWrapper .menu-box{
+    margin-bottom: 30px;
+}
+.pageWrapper .menu-box .heading-title{
+margin-top: 50px;
+}

@@ -1,0 +1,63 @@
+.paymentpage .bootcards-list h4{
+font-size: 1rem;
+}
+.paymentpage .bootcards-list p{
+    font-size: 14px;
+    }
+.paymentpage .leftpanel h5{
+font-size: 15px;
+margin-bottom: 5px;
+}
+.paymentpage .leftpanel label{
+    font-size: 14px;
+    color: #666;
+}
+
+@media only screen and (max-width: 767px) {
+    .leftpanel{position: relative;width: 80vw;}
+    .leftpanel .left, 
+    .leftpanel .right {
+        position: absolute;
+        top: -38px;        
+        font-size: 20px;
+        font-weight: bold;
+        display: inline-block;
+        cursor: pointer;
+        background: #d65106;
+        color: #fff;
+        width: 34px;
+        height: 34px;
+        padding-left: 8px;
+        overflow: hidden;
+        z-index: 9;
+    }
+    .leftpanel .left{
+        right: 1px;
+    }
+    .leftpanel .right{
+        left: 0px;
+    }
+    .leftpanel .left:after {
+        content: '\2329\2329\00A0\00A0\00A0\00A0\00A0\00A0\00A0\00A0\00A0\00A0\00A0\2329\2329';
+        
+    }
+    .leftpanel .right:after {
+       content: '\232A\232A\00A0\00A0\00A0\00A0\00A0\00A0\00A0\00A0\00A0\00A0\00A0\232A\232A'; 
+    }
+    
+    .leftpanel .sidebarInner.hide {
+        display: none;
+    }
+    .leftpanel .sidebarInner.show{
+        background: #fff;
+        border: 1px solid #dcdcdc;
+        width: 80vw;
+        position: absolute;
+        top: -38px;
+        left: -1px;
+        z-index: 9;
+        padding:10px 25px;       
+        display: block;
+    }
+  }
+  

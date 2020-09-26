@@ -1,0 +1,76 @@
+/* .homeCarousel .carousel{height: 610px; overflow: hidden;} */
+.homeCarousel .carousel .carousel-inner .item{display: none;}
+.homeCarousel .carousel .carousel-inner .item.active{display: block;}
+.homeCarousel .carousel .carousel-inner .overlay-background {
+    background: #333;
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    left: 0;
+    top: 0;
+    opacity: 0.5;
+}
+.homeCarousel .carousel .carousel-inner .carousel-caption{bottom: auto;top:20%;}
+.homeCarousel .carousel .carousel-inner .carousel-caption h3{font-size: 60px;}
+.homeCarousel .carousel .carousel-inner .carousel-caption p{font-size: 18px;}
+.homeCarousel .carousel .carousel-inner .carousel-caption .btn-outline-white{
+    color: #fff;
+    background-color: #d65106;
+    background-image: none;
+    border-color: #d65106;
+}
+
+.homeCarousel .carousel .carousel-control.left,
+.homeCarousel .carousel .carousel-control.right{
+    background: #d65106;
+    position: absolute;
+    height: 54px;
+    width: 54px;
+    top: 50%;
+    font-size: 20px;
+    display: block;
+    color: #fff;
+    border-radius: 4px;
+    line-height: 63px;
+    text-align: center;
+    transition: all .3s ease-in-out;
+}
+.homeCarousel .carousel .carousel-control.left:hover,
+.homeCarousel .carousel .carousel-control.right:hover{
+    background:#c14600;
+}
+.homeCarousel .carousel .carousel-control.left{
+    left: 0;
+}
+.homeCarousel .carousel .carousel-control.right{
+    right: 0;
+}
+.homeCarousel .carousel .carousel-control.left .glyphicon-chevron-left{
+    width: 0; 
+  height: 0; 
+  display: inline-block;
+  border-top: 10px solid transparent;
+  border-bottom: 10px solid transparent;   
+  border-right:10px solid #fff; 
+}
+.homeCarousel .carousel .carousel-control.right .glyphicon-chevron-right{
+    width: 0; 
+  height: 0; 
+  display: inline-block;
+  border-top: 10px solid transparent;
+  border-bottom: 10px solid transparent; 
+  
+  border-left:10px solid #fff; 
+}
+
+@media only screen and (max-width: 767px) {
+    .homeCarousel .carousel .carousel-inner .carousel-caption{padding:0;}
+    .homeCarousel .carousel .carousel-inner .carousel-caption h3{font-size: 28px;line-height: normal;}
+    .homeCarousel .carousel .carousel-inner .carousel-caption p{font-size: 14px;line-height: normal;}
+    .homeCarousel .carousel .carousel-inner .carousel-caption h3 br,
+    .homeCarousel .carousel .carousel-inner .carousel-caption p br{display: none;}
+    .homeCarousel .carousel .carousel-indicators{
+margin-bottom: 2px;
+    }
+    
+}

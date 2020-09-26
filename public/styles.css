@@ -1,0 +1,99 @@
+
+.addmargin {
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+.centeralign {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+
+}
+.page-breadcrumb {
+  padding: 250px 0 150px;
+  background: url(../assets/img/all-bg.jpg) no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+  background-position: 0 0;
+  position: relative;
+}
+.all-page-title::before {
+  background: #010101;
+  content: "";
+  height: 100%;
+  left: 0;
+  position: absolute;
+  top: 0;
+  width: 100%;
+  z-index: 1;
+  opacity: 0.8;
+}
+.all-page-title .container {
+  position: relative;
+  z-index: 2;
+}
+.footer-area .container {
+  position: relative;
+  z-index: 1;
+}
+.bg-f {
+  background-image: url(../assets/img/footer-bg.jpg);
+  background-attachment: scroll;
+  background-clip: initial;
+  background-color: rgba(0, 0, 0, 0);
+  background-origin: initial;
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+}
+.bg-f::before {
+  background: #010101;
+  content: "";
+  height: 100%;
+  left: 0;
+  position: absolute;
+  top: 0;
+  width: 100%;
+  z-index: 1;
+  opacity: 0.8;
+}
+.vegIcon {
+  border: 1px solid #008000;
+  width: 14px;
+  height: 14px;
+  display: inline-block;
+  position: relative;
+}
+.vegIcon:before {
+  content: '';
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  background: #008000;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+.nonVegIcon {
+  border: 1px solid #ad4728;
+  width: 14px;
+  height: 14px;
+  display: inline-block;
+  position: relative;
+}
+.nonVegIcon:before {
+  content: '';
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  background: #ad4728;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+.card-title .vegIcon, .card-title .nonVegIcon {
+  top: 2px;
+  margin-right: 4px;
+}
