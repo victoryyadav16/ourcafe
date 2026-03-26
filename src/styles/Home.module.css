@@ -1,0 +1,77 @@
+.main {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6rem;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 65em;
+  width: 100%;
+}
+
+title {
+  margin: 4rem 0 2rem;
+  font-size: 3.2rem;
+  line-height: 1.15;
+}
+
+title .highlight {
+  color: #0070f3;
+}
+
+description {
+  margin: 4rem 0;
+  font-size: 1.1rem;
+  line-height: 1.5;
+}
+
+grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  max-width: 100%;
+  width: 100%;
+  margin-top: 3rem;
+  gap: 1rem;
+}
+
+.card {
+  padding: 1.5rem;
+  border-radius: 0.75rem;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.card h2 {
+  margin: 0 0 1rem;
+  font-size: 1.3rem;
+}
+
+.card p {
+  margin: 0;
+  opacity: 0.8;
+}
+
+@media (max-width: 700px) {
+  .main {
+    padding: 2rem;
+  }
+
+  .title {
+    font-size: 2rem;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+  }
+}
